@@ -1,8 +1,6 @@
 # Classifying TESS Objects of Interest with ~650 Labels: results and figure data
 
-Results and the data behind Figure 1 of the Research Note of the AAS:
-
-> Mouselimis, L. Sp. (2026), *Classifying TESS Objects of Interest with ~650 Labels: Kepler-Pretrained CNN and AutoML Models Benchmarked against ExoMiner++*, Research Notes of the AAS (submitted 2026 October 23).
+Results and the data behind Figure 1 of the analysis *Classifying TESS Objects of Interest with ~650 Labels: Kepler-Pretrained CNN and AutoML Models Benchmarked against ExoMiner++* (L. Sp. Mouselimis, Monopteryx, 2026).
 
 This repository contains **results only**.
 
@@ -40,7 +38,7 @@ The full pipeline was rerun from the archived downloads with pinned software ver
 
 Labels from ExoFOP-TESS (TFOPWG dispositions). Light curves and Data Validation products from the TESS Science Processing Operations Center via MAST. Kepler data from MAST and the NASA Exoplanet Archive. Star grouping with Gaia DR3 (ESA). ExoMiner++ scores produced by running NASA's public ExoMiner++ v2.2.0 container.
 
-Dataset DOIs (as cited in the Research Note):
+Dataset DOIs:
 
 - TESS Light Curves – All Sectors (two-minute cadence), MAST: [10.17909/t9-nmc8-f686](https://doi.org/10.17909/t9-nmc8-f686)
 - Kepler light curves, Q0–Q17, long cadence, MAST: [10.17909/T9488N](https://doi.org/10.17909/T9488N)
@@ -51,6 +49,8 @@ Note: the two IPAC DOIs (NEA4, ExoFOP5) resolve through doi.org to `catcopy.ipac
 
 ## License and citation
 
-Released under **CC BY 4.0**: you may share and adapt the material, including commercially, provided you give appropriate credit. Please cite the Research Note above (DOI to be added on publication).
+Released under **CC BY 4.0**: you may share and adapt the material, including commercially, provided you give appropriate credit. Please cite this repository:
+
+> Mouselimis, L. Sp. (2026), *Classifying TESS Objects of Interest with ~650 Labels: results and figure data*, GitHub, https://github.com/monopteryx/tess-toi-classification-results
 
 Contact: Lampros Sp. Mouselimis, Monopteryx · [mouselimislampros@monopteryx.com](mailto:mouselimislampros@monopteryx.com) · ORCID [0000-0002-8024-1546](https://orcid.org/0000-0002-8024-1546)
